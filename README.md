@@ -2,11 +2,11 @@
 My solution for the UPES 100 days of code challenge in C programming.
 
 ## Progress
-- Completed: **Day 1 – Day 55** (55/100 days)
+- Completed: **Day 1 – Day 60** (60/100 days)
 
 - [x] Days 1–10: Basics, Conditionals & Loops
 - [x] Days 11–20: Patterns, Series & Number Problems
 - [x] Days 21–30: Functions & 1D Arrays
 - [x] Days 31–40: Searching, Sorting & 2D Matrices
 - [x] Days 41–50: Strings & Character Manipulation
-- [ ] Days 51–60: Array Algorithms & Sliding Window *(in progress)*
+- [x] Days 51–60: Array Algorithms & Sliding Window
